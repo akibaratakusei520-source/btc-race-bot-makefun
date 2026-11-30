@@ -1,5 +1,9 @@
 # Patient Peak — a cbBTC/USDC bar-replay bot
 
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/akibaratakusei520-source/btc-race-bot-makefun/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/akibaratakusei520-source/btc-race-bot-makefun/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+
 An entry for make.fun's **"Race a BTC trading bot live for 24 hours"**
 ($100 in USDC). `main.py` trades Coinbase Wrapped BTC against USDC on
 one-minute bars through the kit's Python shim (`vendor/makefun_bars.py`,
